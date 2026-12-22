@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>خبز العيلة | Khobz El Ayle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FAF2E4;
+    --cream-deep:#F1E4CB;
+    --crust:#3D2817;
+    --crust-soft:#6B4F3B;
+    --red:#A32D2D;
+    --red-deep:#7A1F1F;
+    --gold:#D9A441;
+    --gold-bright:#F5D073;
+    --gold-dark:#8F5E12;
+    --white:#FFFEFB;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:'Tajawal',sans-serif;
+    background:var(--cream);
+    color:var(--crust);
+    min-height:100vh;
+  }
+  .wrap{max-width:480px;margin:0 auto;padding:0 0 60px;}
+
+  header{
+    text-align:center;
+    padding:36px 20px 28px;
+    position:relative;
+  }
+  .brand-lockup{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+  }
+  .wheat-crown{
+    width:240px;
+    height:68px;
+    display:block;
+    margin-bottom:-12px;
+    filter:drop-shadow(0 2px 2px rgba(61,40,23,.22));
+  }
+  .title-row{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    width:100%;
+  }
+  .title-line{
+    flex:1;
+    max-width:64px;
+    height:2.5px;
+    background:linear-gradient(90deg,transparent,var(--gold),var(--gold-dark));
+    border-radius:2px;
+  }
+  .title-line.right{
+    background:linear-gradient(270deg,transparent,var(--gold),var(--gold-dark));
+  }
+  h1{
+    font-family:'Lalezar',sans-serif;
+    font-size:48px;
+    line-height:1;
+    margin-bottom:2px;
+    background:linear-gradient(180deg,#B83636 0%,var(--red) 55%,var(--red-deep) 100%);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    filter:drop-shadow(0 2px 0 rgba(217,164,65,.35));
+    white-space:nowrap;
+  }
+  .title-curve{
+    width:230px;
+    height:18px;
+    display:block;
+    margin:-4px auto 8px;
+    filter:drop-shadow(0 1px 1px rgba(61,40,23,.18));
+  }
+  .tagline{
+    font-size:13px;
+    letter-spacing:.12em;
+    color:var(--crust-soft);
+    font-weight:700;
+  }
+
+  .wave{
+    width:100%;height:18px;
+    display:block;
+  }
+
+  section{padding:28px 24px;}
+
+  .tabs{
+    display:flex;justify-content:center;gap:8px;margin-bottom:18px;flex-wrap:wrap;
+  }
+  .tab{
+    padding:8px 16px;border-radius:999px;font-size:13px;font-weight:700;
+    border:1px solid var(--cream-deep);background:var(--white);color:var(--crust-soft);
+    cursor:pointer;
+  }
+  .tab.active{background:var(--red);color:var(--white);border-color:var(--red);}
+
+  .menu-grid{display:flex;flex-direction:column;gap:10px;}
+  .item{
+    background:var(--white);
+    border:1px solid var(--cream-deep);
+    border-radius:14px;
+    padding:14px 18px;
+    display:flex;justify-content:space-between;align-items:center;
+    gap:12px;
+  }
+  .item-name{font-size:16px;font-weight:700;margin-bottom:2px;}
+  .item-ar{display:block;font-size:13px;font-weight:500;color:var(--crust-soft);margin-top:2px;}
+  .item-cat{font-size:11px;letter-spacing:.08em;color:var(--crust-soft);font-weight:700;}
+  .item-dot{width:8px;height:8px;border-radius:999px;background:var(--gold);flex-shrink:0;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="brand-lockup">
+      <svg class="wheat-crown" viewBox="0 0 260 76" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="goldStalk" x1="18" y1="10" x2="242" y2="66" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#8A570E"/>
+            <stop offset="28%" stop-color="#F5D073"/>
+            <stop offset="55%" stop-color="#D9A441"/>
+            <stop offset="82%" stop-color="#F0C45E"/>
+            <stop offset="100%" stop-color="#7D4E0B"/>
+          </linearGradient>
+        </defs>
+
+        <path d="M22 60C74 24 156 18 238 46" stroke="url(#goldStalk)" stroke-width="3.4" stroke-linecap="round"/>
+        <path d="M36 63C88 32 162 27 224 51" stroke="#6E4409" stroke-width="1.2" stroke-linecap="round" opacity=".55"/>
+
+        <g fill="url(#goldStalk)" stroke="#7A4B0A" stroke-width="0.9">
+          <path d="M56 43C54 33 63 26 73 27C71 37 64 43 56 43Z"/>
+          <path d="M74 34C73 23 83 16 94 18C91 28 83 34 74 34Z"/>
+          <path d="M94 27C94 16 105 10 116 13C112 23 103 28 94 27Z"/>
+          <path d="M115 24C116 13 128 9 138 13C133 23 124 27 115 24Z"/>
+          <path d="M136 25C139 15 150 12 160 17C154 26 145 29 136 25Z"/>
+          <path d="M156 30C160 21 171 19 180 25C173 33 164 35 156 30Z"/>
+          <path d="M175 37C180 29 190 29 198 35C190 42 182 43 175 37Z"/>
+
+          <path d="M68 50C71 42 81 39 90 43C84 50 76 53 68 50Z"/>
+          <path d="M89 42C93 34 103 32 112 37C105 44 97 46 89 42Z"/>
+          <path d="M111 37C116 29 126 28 135 34C127 40 119 42 111 37Z"/>
+          <path d="M133 36C139 29 149 29 157 35C149 41 141 42 133 36Z"/>
+          <path d="M154 40C160 34 170 35 177 41C169 46 161 46 154 40Z"/>
+        </g>
+
+        <g stroke="#FFF0BE" stroke-width="1.1" stroke-linecap="round" opacity=".8">
+          <path d="M60 39L68 32"/>
+          <path d="M79 30L88 23"/>
+          <path d="M99 23L109 17"/>
+          <path d="M120 20L131 16"/>
+          <path d="M141 21L152 19"/>
+          <path d="M161 26L172 26"/>
+        </g>
+      </svg>
+
+      <div class="title-row">
+        <span class="title-line"></span>
+        <h1>خبز العيلة</h1>
+        <span class="title-line right"></span>
+      </div>
+
+      <svg class="title-curve" viewBox="0 0 240 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M16 14C76 3 164 3 224 14" stroke="url(#goldStalk)" stroke-width="2.6" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <div class="tagline">MANOUCHEH &nbsp;·&nbsp; FRESH DAILY &nbsp;·&nbsp; Hrajel LEBANON</div>
+  </header>
+
+  <svg class="wave" viewBox="0 0 480 18" preserveAspectRatio="none"><path d="M0 9 Q 20 0, 40 9 T 80 9 T 120 9 T 160 9 T 200 9 T 240 9 T 280 9 T 320 9 T 360 9 T 400 9 T 440 9 T 480 9" stroke="#D9A441" stroke-width="2" fill="none"/></svg>
+
+  <section>
+    <div class="tabs" dir="ltr">
+      <div class="tab active" data-filter="all">All</div>
+      <div class="tab" data-filter="manakish">Manakish</div>
+      <div class="tab" data-filter="plates">Plates</div>
+      <div class="tab" data-filter="drinks">Drinks</div>
+      <div class="tab" data-filter="desserts">Desserts</div>
+    </div>
+
+    <div class="menu-grid" id="menu">
+      <!-- MANAKISH -->
+      <div class="item" data-cat="manakish">
+        <div><div class="item-name">Manoucheh Zaatar <span class="item-ar">منقوشة زعتر</span></div><div class="item-cat">MANAKISH</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="manakish">
+        <div><div class="item-name">Manoucheh Zaatar with Vegetables <span class="item-ar">منقوشة زعتر بخضرة</span></div><div class="item-cat">MANAKISH</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="manakish">
+        <div><div class="item-name">Manoucheh Zaatar with Tomato &amp; Onion <span class="item-ar">منقوشة زعتر مع بندورة و بصل</span></div><div class="item-cat">MANAKISH</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="manakish">
+        <div><div class="item-name">Manoucheh Zaatar with Labneh <span class="item-ar">منقوشة زعتر مع لبنة</span></div><div class="item-cat">MANAKISH</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="manakish">
+        <div><div class="item-name">Manoucheh Cocktail Zaatar &amp; Cheese <span class="item-ar">منقوشة كوكتيل زعتر و جبنة</span></div><div class="item-cat">MANAKISH</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="manakish">
+        <div><div class="item-name">Cheese Manoucheh <span class="item-ar">منقوشة جبنة</span></div><div class="item-cat">MANAKISH</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="manakish">
+        <div><div class="item-name">Cheese Manoucheh with Chili <span class="item-ar">منقوشة جبنة مع حر</span></div><div class="item-cat">MANAKISH</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="manakish">
+        <div><div class="item-name">Cheese &amp; Ham Manoucheh <span class="item-ar">منقوشة جبنة و جمبون</span></div><div class="item-cat">MANAKISH</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="manakish">
+        <div><div class="item-name">Manoucheh Labneh <span class="item-ar">منقوشة لبنة</span></div><div class="item-cat">MANAKISH</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="manakish">
+        <div><div class="item-name">Manoucheh Labneh with Vegetables <span class="item-ar">منقوشة لبنة مع خضرة</span></div><div class="item-cat">MANAKISH</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="manakish">
+        <div><div class="item-name">Arous Labneh Markouk <span class="item-ar">عروس لبنة بالمرقوق</span></div><div class="item-cat">MANAKISH</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="manakish">
+        <div><div class="item-name">Arous Labneh with Vegetables Markouk <span class="item-ar">عروس لبنة مع خضرة بالمرقوق</span></div><div class="item-cat">MANAKISH</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="manakish">
+        <div><div class="item-name">Qrisheh Manoucheh <span class="item-ar">منقوشة قريشة</span></div><div class="item-cat">MANAKISH</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="manakish">
+        <div><div class="item-name">Qrisheh &amp; Kawarma Manoucheh <span class="item-ar">منقوشة قريشة و قورما</span></div><div class="item-cat">MANAKISH</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="manakish">
+        <div><div class="item-name">Kishk Manoucheh <span class="item-ar">منقوشة كشك</span></div><div class="item-cat">MANAKISH</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="manakish">
+        <div><div class="item-name">Kawarma Manoucheh <span class="item-ar">منقوشة قورما</span></div><div class="item-cat">MANAKISH</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="manakish">
+        <div><div class="item-name">Cheese &amp; Kawarma Manoucheh <span class="item-ar">منقوشة جبنة مع قورما</span></div><div class="item-cat">MANAKISH</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="manakish">
+        <div><div class="item-name">Soujouk &amp; Cheese Manoucheh <span class="item-ar">منقوشة سجق مع جبنة</span></div><div class="item-cat">MANAKISH</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="manakish">
+        <div><div class="item-name">Kafta Manoucheh <span class="item-ar">منقوشة كفتة</span></div><div class="item-cat">MANAKISH</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="manakish">
+        <div><div class="item-name">Kafta &amp; Cheese Manoucheh <span class="item-ar">منقوشة كفتة مع جبنة</span></div><div class="item-cat">MANAKISH</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="manakish">
+        <div><div class="item-name">Lahme Bi Ajeen <span class="item-ar">منقوشة لحم بعجين</span></div><div class="item-cat">MANAKISH</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="manakish">
+        <div><div class="item-name">Fatayer <span class="item-ar">فطاير</span></div><div class="item-cat">MANAKISH</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="manakish">
+        <div><div class="item-name">Pizza</div><div class="item-cat">MANAKISH</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+
+      <!-- PLATES -->
+      <div class="item" data-cat="plates">
+        <div><div class="item-name">Labneh Plate <span class="item-ar">صحن لبنة</span></div><div class="item-cat">PLATES</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="plates">
+        <div><div class="item-name">Labneh with Vegetables Plate <span class="item-ar">صحن لبنة مع خضرة</span></div><div class="item-cat">PLATES</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="plates">
+        <div><div class="item-name">Shankleesh Plate <span class="item-ar">صحن شنكليش</span></div><div class="item-cat">PLATES</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="plates">
+        <div><div class="item-name">Grilled Halloum Plate <span class="item-ar">صحن حلوم مشوي</span></div><div class="item-cat">PLATES</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="plates">
+        <div><div class="item-name">Vegetables Plate <span class="item-ar">صحن خضرة</span></div><div class="item-cat">PLATES</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="plates">
+        <div><div class="item-name">Eggs Plate <span class="item-ar">صحن بيض</span></div><div class="item-cat">PLATES</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="plates">
+        <div><div class="item-name">Eggs with Kawarma Plate <span class="item-ar">صحن بيض مع قورما</span></div><div class="item-cat">PLATES</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+
+      <!-- DRINKS -->
+      <div class="item" data-cat="drinks">
+        <div><div class="item-name">Medium Coffee Pot <span class="item-ar">ركوة قهوة وسط</span></div><div class="item-cat">DRINKS</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="drinks">
+        <div><div class="item-name">Large Coffee Pot <span class="item-ar">ركوة قهوة كبيرة</span></div><div class="item-cat">DRINKS</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="drinks">
+        <div><div class="item-name">Tea Cup <span class="item-ar">كباية شاي</span></div><div class="item-cat">DRINKS</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="drinks">
+        <div><div class="item-name">Tea Pot <span class="item-ar">ابريق شاي</span></div><div class="item-cat">DRINKS</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="drinks">
+        <div><div class="item-name">Nescafe 2 in 1</div><div class="item-cat">DRINKS</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="drinks">
+        <div><div class="item-name">Nescafe 3 in 1</div><div class="item-cat">DRINKS</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="drinks">
+        <div><div class="item-name">Cappuccino</div><div class="item-cat">DRINKS</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="drinks">
+        <div><div class="item-name">Pepsi</div><div class="item-cat">DRINKS</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="drinks">
+        <div><div class="item-name">7up</div><div class="item-cat">DRINKS</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="drinks">
+        <div><div class="item-name">Mirinda</div><div class="item-cat">DRINKS</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="drinks">
+        <div><div class="item-name">Ayran <span class="item-ar">لبن عيران</span></div><div class="item-cat">DRINKS</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="drinks">
+        <div><div class="item-name">Juice</div><div class="item-cat">DRINKS</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="drinks">
+        <div><div class="item-name">Water <span class="item-ar">مياه</span></div><div class="item-cat">DRINKS</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+
+      <!-- DESSERTS -->
+      <div class="item" data-cat="desserts">
+        <div><div class="item-name">Chocoba <span class="item-ar">شوكوبا</span></div><div class="item-cat">DESSERTS</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="desserts">
+        <div><div class="item-name">Mhalabie <span class="item-ar">مهلبية</span></div><div class="item-cat">DESSERTS</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="desserts">
+        <div><div class="item-name">Custard <span class="item-ar">كاسترد</span></div><div class="item-cat">DESSERTS</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="desserts">
+        <div><div class="item-name">Meghli <span class="item-ar">مغلي</span></div><div class="item-cat">DESSERTS</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+      <div class="item" data-cat="desserts">
+        <div><div class="item-name">Jello <span class="item-ar">جيلي</span></div><div class="item-cat">DESSERTS</div></div>
+        <span class="item-dot" aria-hidden="true"></span>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const tabs = document.querySelectorAll('.tab');
+  const items = document.querySelectorAll('.menu-grid .item');
+
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+
+      const filter = tab.dataset.filter;
+
+      items.forEach(item => {
+        if (filter === 'all' || item.dataset.cat === filter) {
+          item.style.display = 'flex';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    });
+  });
+});
+</script>
+</body>
+</html>
